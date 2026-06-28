@@ -1,0 +1,26 @@
+{
+  "name": "tetris-babylon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@babylonjs/gui": "^9.4.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@babylonjs/core": "^9.0.0",
+    "@babylonjs/inspector": "^9.0.0",
+    "ts-loader": "^9.5.4",
+    "typescript": "^6.0.2",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.2"
+  }
+}
